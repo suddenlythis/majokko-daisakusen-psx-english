@@ -2,7 +2,7 @@
 
 An unofficial fan translation patch for **Majokko Daisakusen: Little Witching Mischiefs** (Majokko Daisakusen - Little Witching Mischiefs / 魔女っ子大作戦).
 It contains only the changes to the game's files, not the game. You need your own copy of
-**Majokko Daisakusen - Little Witching Mischiefs (Japan)** (SLPS-01850), the Redump version.
+**Majokko Daisakusen - Little Witching Mischiefs (Japan)** (SLPS-01850) (Redump version).
 
 Majokko Daisakusen is a strategy game from Bandai, made by Toys for Bob on the engine of their game The Unholy War and released in Japan in 1999 for the PlayStation. It brings together the heroines of seven Toei magical-girl series, from Sally the Witch (1966) to Lalabel, the Magical Girl (1980). Each of the twelve maps is a board of hexes, and when two units meet the fight is a short real-time 3D battle. This release has the full game in English.
 
@@ -26,7 +26,7 @@ Version 1.0: the whole game in English, from the dialogue and the seven endings 
 | Menus and system text | Done | Commands, status, options, save and load, notices, the ten mini-game cards, and every name in the game |
 | Pictures with text | Done | The title logo, the title menu, the heroine-select book, window headings and labels |
 | Spoken scenes | Done | English subtitles for the dream before the opening and each heroine's spoken introduction |
-| Tested on | DuckStation and PCSX-Redux | |
+| Tested on | DuckStation | |
 
 ## About the game
 
