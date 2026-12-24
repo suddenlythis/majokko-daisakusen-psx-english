@@ -68,10 +68,10 @@ A save state made on the Japanese game keeps the old program and text in memory,
 
 ## About this translation
 
-- The game is a children's cartoon crossover played straight. The English keeps to that. Nothing has been added and nothing toned down.
+- The game is a children's anime crossover.
+- The casts of the seven series use their usual English spellings. The three characters made for the game are Lirio, Azucena and Zarem. No official spellings exist for them.
 - Much of the story is spoken by whichever heroine you chose, and the game shows the same words for all seven. Those lines are written to suit any of them.
 - There are no Japanese honorifics. The relationship is carried by the wording instead.
-- The casts of the seven series use their usual English spellings. The three characters made for the game are Lirio, Azucena and Zarem. No official spellings exist for them.
 
 ## What is in English
 
@@ -98,14 +98,10 @@ text. Nothing about the story, the events or the rules was changed.
 
 ## Not translated
 
-- The movies (company logos, the opening and the staff roll).
-- The voices, which stay in Japanese. Where a scene is spoken with no text on screen, it has English subtitles.
 - The title of the save file as the console's memory card manager shows it.
 
 ## Known issues
 
-- The font is fixed-width. Every letter has the same 6-pixel slot.
-- A line with an odd number of letters has half a cell left over. In a few notices that put a name into a sentence this shows as a slightly wider space.
 - On the options screen the ends of the speed and volume scales are marked - and +. The Japanese has one character each for slow, fast, low and high.
 - On the info panel the terrain label reads Land: because the game leaves three cells for it.
 - The info panel prints mana as Mana:44Mana/2Turn, in the order the Japanese has it.
