@@ -12,7 +12,7 @@
 !SHA1SUMS.txt
 !LICENSE
 !*.xdelta
-!*.cue
+!*.bps
 !screenshots/
 !screenshots/*.png
 !screenshots/*.gif
